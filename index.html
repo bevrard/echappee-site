@@ -4,13 +4,13 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Rouleur — Vélo indoor, courses cyclistes et parcours GPX</title>
-  <meta name="description" content="Revivez les grandes courses cyclistes sur vélo indoor avec Training et Flash, ou explorez vos parcours GPX commentés avec Échappée dans Rouleur." />
+  <meta name="description" content="Revivez les grandes courses, en pédalant au rythme de l’action. Sur votre vélo d’intérieur, devant les images de la course avec Rouleur." />
   <link rel="canonical" href="https://rouleur.club/" />
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="fr_FR" />
   <meta property="og:site_name" content="Rouleur" />
   <meta property="og:title" content="Rouleur — Vélo indoor, courses cyclistes et parcours GPX" />
-  <meta property="og:description" content="Revivez les grandes courses cyclistes sur vélo indoor avec Training et Flash, ou explorez vos parcours GPX commentés avec Échappée dans Rouleur." />
+  <meta property="og:description" content="Revivez les grandes courses, en pédalant au rythme de l’action. Sur votre vélo d’intérieur, devant les images de la course avec Rouleur." />
   <meta property="og:url" content="https://rouleur.club/" />
   <meta property="og:image" content="https://rouleur.club/assets/rouleur-logo.png" />
   <meta property="og:image:width" content="1254" />
@@ -18,7 +18,7 @@
   <meta property="og:image:alt" content="Rouleur — Ride like a legend, montagne et cycliste" />
   <meta name="twitter:card" content="summary" />
   <meta name="twitter:title" content="Rouleur — Vélo indoor, courses cyclistes et parcours GPX" />
-  <meta name="twitter:description" content="Revivez les grandes courses cyclistes sur vélo indoor avec Training et Flash, ou explorez vos parcours GPX commentés avec Échappée dans Rouleur." />
+  <meta name="twitter:description" content="Revivez les grandes courses, en pédalant au rythme de l’action. Sur votre vélo d’intérieur, devant les images de la course avec Rouleur." />
   <meta name="twitter:image" content="https://rouleur.club/assets/rouleur-logo.png" />
   <meta name="twitter:image:alt" content="Rouleur — Ride like a legend, montagne et cycliste" />
   <meta name="theme-color" content="#0a0a0a" />
@@ -43,7 +43,7 @@
       "@id": "https://rouleur.club/#webpage",
       "url": "https://rouleur.club/",
       "name": "Rouleur — Vélo indoor, courses cyclistes et parcours GPX",
-      "description": "Revivez les grandes courses cyclistes sur vélo indoor avec Training et Flash, ou explorez vos parcours GPX commentés avec Échappée dans Rouleur.",
+      "description": "Revivez les grandes courses, en pédalant au rythme de l’action. Sur votre vélo d’intérieur, devant les images de la course avec Rouleur.",
       "inLanguage": "fr",
       "isPartOf": {
         "@id": "https://rouleur.club/#website"
@@ -364,6 +364,14 @@
       box-shadow: none;
     }
 
+    #rouleur-demo { padding: 0; text-align: left; margin-top: 1rem; }
+    #rouleur-demo video, #rouleur-demo img { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: contain; border-radius: 12px; }
+    #rouleur-demo button { font: inherit; padding: .75rem; border: 1px solid var(--line); border-radius: 12px; background: var(--paper); color: var(--ink); cursor: pointer; }
+    #rouleur-demo .preview { width: 100%; }
+    #rouleur-demo button:focus-visible, #rouleur-demo summary:focus-visible { outline: 3px solid var(--pink); outline-offset: 4px; }
+    #rouleur-demo details { margin-top: 1rem; }
+    #rouleur-demo .credits { font-size: .8rem; margin-top: .75rem; }
+
     footer {
       border-top: 1px solid var(--line);
       padding: 1.5rem 0 2.5rem;
@@ -405,11 +413,10 @@
     <section class="hero">
       <div>
         <p class="eyebrow">Rouleur · Ride like a legend</p>
-        <h1>Les grandes courses cyclistes, <em>relancées</em> sur vélo indoor.</h1>
+        <h1>Revivez les grandes courses, <em>en pédalant au rythme de l’action.</em></h1>
         <p class="lede">
-          Revivez les grandes courses du cyclisme sur votre vélo indoor, enchaînez les vidéos
-          en Flash ou partez sur votre propre parcours GPX avec Échappée.
-          Une application, plusieurs façons de rouler.
+          Sur votre vélo d’intérieur, devant les images de la course.
+          Retrouvez l’émotion des grandes courses et laissez-vous emporter par l’action.
         </p>
         <div class="actions">
           <a class="btn btn-primary" href="https://legend-161af.web.app" target="_blank" rel="noopener">Essayer l’app</a>
@@ -418,26 +425,27 @@
       </div>
       <aside class="hero-card">
         <img src="assets/rouleur-logo.png" width="1254" height="1254" alt="Rouleur — Ride like a legend, montagne et cycliste" />
-        <p>Les grandes courses. Vos propres échappées.</p>
+        <p>Les grandes courses. À vous de les vivre.</p>
+        <section id="rouleur-demo" aria-label="Démonstration de Rouleur" hidden></section>
       </aside>
     </section>
 
     <section id="vision">
       <h2 class="section-title">La passion du vélo comme fil conducteur</h2>
-      <p class="section-sub">Rouleur relie les images des grandes courses à votre effort, et les lieux de vos parcours à leurs histoires. Choisissez votre expérience depuis l’application.</p>
+      <p class="section-sub">Choisissez une course, installez-vous sur votre vélo et retrouvez les images et les commentaires d’origine. Laissez l’intensité de la course accompagner votre effort.</p>
       <div class="grid">
         <article class="card"><span class="pill">Découvrir</span><h3>Des courses et des coureurs</h3><p>Explorez les éditions du catalogue, leurs vidéos, leurs vainqueurs et les fiches des cyclistes. Gardez vos favoris et les courses à regarder plus tard.</p></article>
         <article class="card"><span class="pill pink">Ressentir</span><h3>Un vélo connecté</h3><p>Connectez un vélo compatible Bluetooth, ou découvrez la démonstration. Le pilotage de difficulté s’active explicitement et dépend du matériel et du contenu disponibles.</p></article>
-        <article class="card"><span class="pill red">Explorer</span><h3>Votre parcours, vos histoires</h3><p>Importez un GPX pour préparer une sortie Échappée, avec une balade commentée ou une course virtuelle adaptée au relief.</p></article>
+        <article class="card"><span class="pill red">Explorer</span><h3>Votre parcours, votre échappée</h3><p>Avec Échappée, importez un GPX et choisissez le coaching ou la course arcade, en intérieur ou dehors.</p></article>
       </div>
     </section>
     <section id="experiences">
-      <h2 class="section-title">Trois façons de prendre la route</h2>
-      <p class="section-sub">Les courses historiques et les sorties libres se retrouvent dans Rouleur.</p>
+      <h2 class="section-title">Choisissez votre façon de rouler</h2>
+      <p class="section-sub">Une course à revivre, des vidéos à enchaîner ou votre propre échappée.</p>
       <div class="grid">
-        <article class="card"><span class="pill">Training</span><h3>Entrez dans la course</h3><p>Choisissez une édition et une durée proposée. Selon les contenus disponibles, le parcours et les commentaires préparent l’effort avant de retrouver les images de la course.</p></article>
-        <article class="card"><span class="pill pink">Flash</span><h3>Roulez au rythme des images</h3><p>Lancez un enchaînement de vidéos de courses, sans préparation narrative. Passez à la suivante ou laissez la file avancer à la fin de chaque vidéo.</p></article>
-        <article class="card"><span class="pill red">Échappée</span><h3>Dessinez votre sortie</h3><p>Choisissez votre GPX et préparez une balade avec des commentaires sur les lieux et le relief, ou une course arcade contre vingt adversaires virtuels. En indoor ou en outdoor.</p></article>
+        <article class="card"><span class="pill">Courses</span><h3>Revivez une grande course</h3><p>Choisissez une édition et lancez sa vidéo avec ses commentaires d’origine. Sa durée est celle de la vidéo disponible.</p></article>
+        <article class="card"><span class="pill pink">Aléatoire</span><h3>Roulez au rythme des images</h3><p>Enchaînez les vidéos des grandes courses avec leurs commentaires d’origine. Passez à la suivante ou laissez la file avancer à la fin de chaque vidéo.</p></article>
+        <article class="card"><span class="pill red">Échappée</span><h3>Dessinez votre sortie</h3><p>Importez votre GPX et choisissez un coach pour garder le tempo ou une course arcade contre vingt adversaires virtuels. En intérieur ou dehors.</p></article>
       </div>
     </section>
     <section id="demarrer">
@@ -445,10 +453,10 @@
       <div class="status">
         <ul class="status-list">
           <li><span class="dot ok" aria-hidden="true"></span><div><strong>Découvrez l’application en invité</strong><span>Un compte permet de synchroniser le profil, les favoris et la bibliothèque personnelle.</span></div></li>
-          <li><span class="dot next" aria-hidden="true"></span><div><strong>Préparez votre GPX pour Échappée</strong><span>Les fichiers restent dans la bibliothèque locale. Une sortie préparée reste en mémoire : recharger la page fait perdre la séance active.</span></div></li>
+          <li><span class="dot next" aria-hidden="true"></span><div><strong>Préparez votre GPX pour Échappée</strong><span>Les fichiers restent dans la bibliothèque locale. Un parcours de démonstration indoor permet aussi de découvrir le mode sans fichier. Recharger la page fait perdre la séance active.</span></div></li>
           <li><span class="dot" aria-hidden="true"></span><div><strong>En outdoor, gardez la page visible</strong><span>Le suivi GPS nécessite le téléphone déverrouillé ; le suivi en arrière-plan n’est pas disponible. La compatibilité des vélos doit être vérifiée sur appareil.</span></div></li>
         </ul>
-        <aside class="card"><span class="pill">En développement</span><h3>Un projet qui continue de rouler</h3><p>Les modes décrits sont présents dans le code de l’application. Leur disponibilité dépend des contenus et de la version déployée. L’intégration Strava et le coaching personnalisé restent des pistes futures.</p></aside>
+        <aside class="card"><span class="pill">En développement</span><h3>Un projet qui continue de rouler</h3><p>Les modes décrits sont présents dans le code de l’application. Leur disponibilité dépend des contenus et de la version déployée. Échappée propose un coaching adapté à la séance. L’intégration Strava et les programmes d’entraînement sur plusieurs semaines restent des pistes futures.</p></aside>
       </div>
     </section>
     <section class="cta"><div><h2>À vous de rouler.</h2><p>Une course de légende ou votre prochaine échappée : choisissez votre départ.</p></div><a class="btn btn-primary" href="https://legend-161af.web.app" target="_blank" rel="noopener">Ouvrir Rouleur</a></section>
@@ -468,5 +476,6 @@
       </div>
     </footer>
   </div>
+  <script type="module" src="assets/demo/demo.js"></script>
 </body>
 </html>
