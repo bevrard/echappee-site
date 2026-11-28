@@ -1,0 +1,55 @@
+import { demoMedia } from './media.js';
+
+const host = document.getElementById('rouleur-demo');
+if (host && demoMedia) {
+  const media = demoMedia;
+  const preview = document.createElement('button');
+  preview.type = 'button';
+  preview.className = 'preview';
+  const poster = document.createElement('img');
+  Object.assign(poster, { src: media.poster, alt: '', width: 640, height: 360, loading: 'lazy' });
+  const label = document.createElement('span');
+  label.textContent = 'Voir Rouleur en 15 secondes';
+  preview.append(poster, label);
+  const details = document.createElement('details');
+  const summary = document.createElement('summary');
+  summary.textContent = 'Lire la transcription';
+  const transcript = document.createElement('p');
+  transcript.textContent = media.transcript;
+  details.append(summary, transcript);
+  const credits = document.createElement('p');
+  credits.className = 'credits';
+  credits.textContent = media.credits;
+  host.append(preview, details, credits);
+  host.parentElement.querySelector(':scope > img')?.remove();
+  host.parentElement.prepend(host);
+  host.hidden = false;
+
+  preview.addEventListener('click', () => {
+    const video = document.createElement('video');
+    Object.assign(video, { controls: true, playsInline: true, muted: true, defaultMuted: true, preload: 'none', poster: media.poster });
+    video.setAttribute('aria-label', 'Rouleur en 15 secondes');
+    const track = document.createElement('track');
+    Object.assign(track, { kind: 'captions', src: media.captions, srclang: 'fr', label: 'Français', default: true });
+    video.append(track);
+    const sound = document.createElement('button');
+    sound.type = 'button';
+    sound.textContent = 'Activer le son';
+    sound.addEventListener('click', () => { video.muted = !video.muted; });
+    video.addEventListener('volumechange', () => { sound.textContent = video.muted ? 'Activer le son' : 'Couper le son'; });
+    const stop = () => { video.pause(); video.muted = true; };
+    document.addEventListener('visibilitychange', () => { if (document.hidden) stop(); });
+    window.addEventListener('pagehide', stop);
+    video.addEventListener('error', () => {
+      stop();
+      const fallback = document.createElement('p');
+      fallback.setAttribute('role', 'status');
+      fallback.textContent = 'La vidéo n’est pas disponible. Revivez les grandes courses, en pédalant au rythme de l’action.';
+      video.replaceWith(fallback);
+      sound.remove();
+    }, { once: true });
+    video.src = media.video;
+    preview.replaceWith(video, sound);
+    video.focus();
+  }, { once: true });
+}

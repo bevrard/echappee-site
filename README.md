@@ -8,9 +8,31 @@ Le nom technique du dépôt et les URLs existantes sont conservés.
 - [Documentation de référence](https://github.com/bevrard/legend/blob/main/docs/README.md)
 - [Décision de marque et logo retenu](https://github.com/bevrard/legend/issues/4#issuecomment-6527955878)
 
-Le contenu présente Training, Flash et Échappée d’après le code et la documentation
-fonctionnelle de l’application au commit `3d7a5a4`. Les limites outdoor, matérielles
-et de persistance sont explicites. Strava et le coaching restent des intentions.
+Le contenu présente les courses vidéo, le mode Aléatoire et Échappée d’après le code
+Rouleur au commit `45ccc65`. Les limites outdoor, matérielles et de persistance
+restent explicites. Le coaching de séance appartient à Échappée ; les programmes
+sur plusieurs semaines et Strava restent des intentions.
+
+## Démonstration courte (#310)
+
+La promesse est « Revivez les grandes courses, en pédalant au rythme de l’action. »
+Le lecteur de la première zone est préparé dans [assets/demo/demo.js](assets/demo/demo.js).
+Lorsqu’il est configuré, son aperçu remplace le grand logo du cartouche.
+Il reste masqué car `demoMedia` vaut `null` dans [media.js](assets/demo/media.js).
+Aucune vidéo de démonstration réelle n’est livrée ni annoncée comme publiée.
+
+Pour activer le lecteur, livrer les mêmes médias approuvés que dans l’application,
+puis renseigner `video` (MP4), `poster`, `captions` (WebVTT français), `transcript`
+et `credits` dans `demoMedia`. Utiliser des chemins servis sur le même domaine.
+La vidéo n’est attachée au DOM qu’au clic, sans lecture automatique. Elle démarre
+muette ; les commandes natives et le bouton de son permettent une activation
+volontaire. La transcription et le texte principal restent accessibles en cas
+d’échec. Masquer la page ou la quitter suspend la lecture et coupe le son.
+
+Storyboard, autorisations et procédure de livraison :
+[référence canonique](https://github.com/bevrard/legend/blob/codex/310-presentation/docs/functional/presentation-demo.md).
+Après intégration : vérifier mobile, clavier, sous-titres, son et échec réseau.
+La publication GitHub Pages et le tournage réel sont des étapes distinctes.
 
 ## Prévisualiser
 
@@ -77,7 +99,7 @@ python3 scripts/check-seo.py
 
 Lors d’un changement de domaine, mettre à jour ensemble `CNAME`, la page HTML,
 `robots.txt` et `sitemap.xml`. Conserver les descriptions conformes aux modes
-réellement présentés, sans annoncer Strava ou le coaching comme disponibles.
+réellement présentés, sans annoncer Strava ou un programme d’entraînement longitudinal comme disponibles.
 
 Limites : ces fichiers préparent l’indexation ; ils ne garantissent ni classement
 ni résultat enrichi. Aucun prix, avis ou score n’est inventé dans le JSON-LD.
