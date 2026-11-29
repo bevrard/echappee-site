@@ -1,0 +1,18 @@
+ROULEUR — PRÉSENTATION VIDÉO, VERSION 2
+
+Course réelle sur le téléviseur :
+« Tour de France - Culoz - 15e étape.webm », Benoît Prieur, Wikimedia Commons.
+Fichier publié sous CC0 1.0 :
+https://commons.wikimedia.org/wiki/File:Tour_de_France_-_Culoz_-_15e_%C3%A9tape.webm
+https://creativecommons.org/publicdomain/zero/1.0/
+Transformations : extrait, redimensionnement, incrustation en perspective dans
+le téléviseur et ajustement lumineux. Le son original n’est pas repris.
+L’auteur de l’extrait ne cautionne pas cette présentation.
+
+Cycliste et décor : plans illustratifs générés par IA avec Runway.
+Musique : instrumental original généré avec Runway, puis normalisé et fondu.
+Interface : capture réelle du catalogue Rouleur le 29 novembre 2026.
+Marque et logo : Rouleur.
+
+Ce montage illustre l’expérience ; il ne constitue pas une captation d’un
+essai matériel réel. Il ne montre pas un pilotage automatique de résistance.

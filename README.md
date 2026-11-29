@@ -16,23 +16,33 @@ sur plusieurs semaines et Strava restent des intentions.
 ## Démonstration courte (#310)
 
 La promesse est « Revivez les grandes courses, en pédalant au rythme de l’action. »
-Le lecteur de la première zone est préparé dans [assets/demo/demo.js](assets/demo/demo.js).
-Lorsqu’il est configuré, son aperçu remplace le grand logo du cartouche.
-Il reste masqué car `demoMedia` vaut `null` dans [media.js](assets/demo/media.js).
-Aucune vidéo de démonstration réelle n’est livrée ni annoncée comme publiée.
+Le lecteur de la première zone est défini dans [assets/demo/demo.js](assets/demo/demo.js).
+La [configuration](assets/demo/media.js) active la **version 2 de 15 secondes**
+choisie par le propriétaire pour le site : cycliste généré par IA, extrait réel
+de course incrusté sur le téléviseur, capture du catalogue Rouleur et musique
+instrumentale générée. Il s’agit d’une illustration, pas d’un essai matériel filmé.
 
-Pour activer le lecteur, livrer les mêmes médias approuvés que dans l’application,
-puis renseigner `video` (MP4), `poster`, `captions` (WebVTT français), `transcript`
-et `credits` dans `demoMedia`. Utiliser des chemins servis sur le même domaine.
-La vidéo n’est attachée au DOM qu’au clic, sans lecture automatique. Elle démarre
-muette ; les commandes natives et le bouton de son permettent une activation
-volontaire. La transcription et le texte principal restent accessibles en cas
+Le [MP4](assets/demo/rouleur-demo-v2-15s.mp4) est copié sans modification depuis
+la version 2 approuvée (2 647 500 octets). Son [aperçu](assets/demo/rouleur-demo-v2-poster.jpg),
+ses [sous-titres](assets/demo/rouleur-demo-v2.fr.vtt), sa transcription et ses
+[crédits](assets/demo/credits.txt) sont livrés sur le même domaine. La course est
+un extrait de Benoît Prieur publié sous CC0 ; l’auteur ne cautionne pas le montage.
+La configuration de l’application Legend reste une livraison séparée.
+
+L’aperçu remplace le grand logo du cartouche. Aucun MP4 n’est chargé avant clic.
+Le clic ou la touche Entrée démarre la lecture muette ; les commandes natives
+et le bouton « Activer le son » permettent d’entendre la musique volontairement.
+La transcription, les crédits et le texte principal restent accessibles en cas
 d’échec. Masquer la page ou la quitter suspend la lecture et coupe le son.
 
-Storyboard, autorisations et procédure de livraison :
-[référence canonique](https://github.com/bevrard/legend/blob/codex/310-presentation/docs/functional/presentation-demo.md).
-Après intégration : vérifier mobile, clavier, sous-titres, son et échec réseau.
-La publication GitHub Pages et le tournage réel sont des étapes distinctes.
+Pour remplacer le média, renseigner `video`, `poster`, `captions`, `transcript`
+et `credits` dans `demoMedia`, avec des chemins de même origine. Le champ facultatif
+`creditsUrl` ajoute un lien vers le détail des sources. Mettre `null` masque le lecteur.
+
+Storyboard et historique :
+[référence canonique](https://github.com/bevrard/legend/blob/main/docs/functional/presentation-demo.md).
+La fusion sur `main` déclenche la publication GitHub Pages. Vérifier les fichiers
+et la lecture sur le domaine public après ce déploiement.
 
 ## Prévisualiser
 
