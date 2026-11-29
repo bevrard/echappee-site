@@ -1,4 +1,4 @@
-import { demoMedia } from './media.js';
+import { demoMedia } from './media.js?v=demo-v2';
 
 const host = document.getElementById('rouleur-demo');
 if (host && demoMedia) {
@@ -21,6 +21,12 @@ if (host && demoMedia) {
   credits.className = 'credits';
   credits.textContent = media.credits;
   host.append(preview, details, credits);
+  if (media.creditsUrl) {
+    const source = document.createElement('a');
+    source.href = media.creditsUrl;
+    source.textContent = 'Sources et crédits';
+    host.append(source);
+  }
   host.parentElement.querySelector(':scope > img')?.remove();
   host.parentElement.prepend(host);
   host.hidden = false;
@@ -51,5 +57,7 @@ if (host && demoMedia) {
     video.src = media.video;
     preview.replaceWith(video, sound);
     video.focus();
+    // Le clic sur l’aperçu est une demande explicite de lecture, toujours muette.
+    video.play().catch(() => { /* Les commandes natives restent disponibles. */ });
   }, { once: true });
 }
