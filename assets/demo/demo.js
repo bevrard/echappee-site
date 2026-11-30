@@ -34,7 +34,7 @@ if (host && demoMedia) {
     Object.assign(video, { controls: true, playsInline: true, muted: true, defaultMuted: true, preload: 'none', poster: media.poster });
     video.setAttribute('aria-label', 'Rouleur en 15 secondes');
     const track = document.createElement('track');
-    Object.assign(track, { kind: 'captions', src: media.captions, srclang: 'fr', label: 'Français', default: true });
+    Object.assign(track, { kind: 'captions', src: media.captions, srclang: 'fr', label: 'Français' });
     video.append(track);
     const sound = document.createElement('button');
     sound.type = 'button';
