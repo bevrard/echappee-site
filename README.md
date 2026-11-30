@@ -34,7 +34,8 @@ section dédiée, juste avant « Choisissez votre façon de rouler », avec les 
 classes de titre, de sous-titre et de carte. Aucun MP4 n’est chargé avant clic.
 Le clic ou la touche Entrée démarre la lecture muette ; les commandes natives
 et le bouton « Activer le son » permettent d’entendre la musique volontairement.
-La transcription, les crédits et le texte principal restent accessibles en cas
+Les sous-titres sont désactivés par défaut et restent activables dans les
+commandes natives du lecteur. La transcription, les crédits et le texte principal restent accessibles en cas
 d’échec. Masquer la page ou la quitter suspend la lecture et coupe le son.
 
 Pour remplacer le média, renseigner `video`, `poster`, `captions`, `transcript`
