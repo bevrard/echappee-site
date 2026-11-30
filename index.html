@@ -364,7 +364,7 @@
       box-shadow: none;
     }
 
-    #rouleur-demo { padding: 0; text-align: left; margin-top: 1rem; }
+    #rouleur-demo { padding: 0; text-align: left; margin-top: 0; }
     #rouleur-demo video, #rouleur-demo img { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: contain; border-radius: 12px; }
     #rouleur-demo button { font: inherit; padding: .75rem; border: 1px solid var(--line); border-radius: 12px; background: var(--paper); color: var(--ink); cursor: pointer; }
     #rouleur-demo .preview { width: 100%; }
@@ -426,7 +426,6 @@
       <aside class="hero-card">
         <img src="assets/rouleur-logo.png" width="1254" height="1254" alt="Rouleur — Ride like a legend, montagne et cycliste" />
         <p>Les grandes courses. À vous de les vivre.</p>
-        <section id="rouleur-demo" aria-label="Démonstration de Rouleur" hidden></section>
       </aside>
     </section>
 
@@ -437,6 +436,13 @@
         <article class="card"><span class="pill">Découvrir</span><h3>Des courses et des coureurs</h3><p>Explorez les éditions du catalogue, leurs vidéos, leurs vainqueurs et les fiches des cyclistes. Gardez vos favoris et les courses à regarder plus tard.</p></article>
         <article class="card"><span class="pill pink">Ressentir</span><h3>Un vélo connecté</h3><p>Connectez un vélo compatible Bluetooth, ou découvrez la démonstration. Le pilotage de difficulté s’active explicitement et dépend du matériel et du contenu disponibles.</p></article>
         <article class="card"><span class="pill red">Explorer</span><h3>Votre parcours, votre échappée</h3><p>Avec Échappée, importez un GPX et choisissez le coaching ou la course arcade, en intérieur ou dehors.</p></article>
+      </div>
+    </section>
+    <section id="presentation" aria-labelledby="presentation-title" hidden>
+      <h2 class="section-title" id="presentation-title">Rouleur en 15 secondes</h2>
+      <p class="section-sub">Découvrez les grandes courses sur votre vélo d’intérieur, en images.</p>
+      <div class="card">
+        <div id="rouleur-demo" aria-label="Démonstration de Rouleur"></div>
       </div>
     </section>
     <section id="experiences">
@@ -476,6 +482,6 @@
       </div>
     </footer>
   </div>
-  <script type="module" src="assets/demo/demo.js?v=demo-v2"></script>
+  <script type="module" src="assets/demo/demo.js?v=demo-section"></script>
 </body>
 </html>

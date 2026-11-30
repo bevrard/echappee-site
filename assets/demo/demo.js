@@ -27,9 +27,7 @@ if (host && demoMedia) {
     source.textContent = 'Sources et crédits';
     host.append(source);
   }
-  host.parentElement.querySelector(':scope > img')?.remove();
-  host.parentElement.prepend(host);
-  host.hidden = false;
+  host.closest('section').hidden = false;
 
   preview.addEventListener('click', () => {
     const video = document.createElement('video');
