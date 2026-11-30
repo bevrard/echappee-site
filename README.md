@@ -16,7 +16,7 @@ sur plusieurs semaines et Strava restent des intentions.
 ## Démonstration courte (#310)
 
 La promesse est « Revivez les grandes courses, en pédalant au rythme de l’action. »
-Le lecteur de la première zone est défini dans [assets/demo/demo.js](assets/demo/demo.js).
+Le lecteur de la section « Rouleur en 15 secondes » est défini dans [assets/demo/demo.js](assets/demo/demo.js).
 La [configuration](assets/demo/media.js) active la **version 2 de 15 secondes**
 choisie par le propriétaire pour le site : cycliste généré par IA, extrait réel
 de course incrusté sur le téléviseur, capture du catalogue Rouleur et musique
@@ -29,7 +29,9 @@ ses [sous-titres](assets/demo/rouleur-demo-v2.fr.vtt), sa transcription et ses
 un extrait de Benoît Prieur publié sous CC0 ; l’auteur ne cautionne pas le montage.
 La configuration de l’application Legend reste une livraison séparée.
 
-L’aperçu remplace le grand logo du cartouche. Aucun MP4 n’est chargé avant clic.
+Le grand logo reste dans le cartouche de la première zone. La vidéo occupe une
+section dédiée, juste avant « Choisissez votre façon de rouler », avec les mêmes
+classes de titre, de sous-titre et de carte. Aucun MP4 n’est chargé avant clic.
 Le clic ou la touche Entrée démarre la lecture muette ; les commandes natives
 et le bouton « Activer le son » permettent d’entendre la musique volontairement.
 La transcription, les crédits et le texte principal restent accessibles en cas
@@ -37,7 +39,7 @@ d’échec. Masquer la page ou la quitter suspend la lecture et coupe le son.
 
 Pour remplacer le média, renseigner `video`, `poster`, `captions`, `transcript`
 et `credits` dans `demoMedia`, avec des chemins de même origine. Le champ facultatif
-`creditsUrl` ajoute un lien vers le détail des sources. Mettre `null` masque le lecteur.
+`creditsUrl` ajoute un lien vers le détail des sources. Mettre `null` masque toute la section de présentation.
 
 Storyboard et historique :
 [référence canonique](https://github.com/bevrard/legend/blob/main/docs/functional/presentation-demo.md).
