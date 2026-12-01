@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Rouleur — Indoorfietsen, wielerwedstrijden en GPX-routes</title>
+  <meta name="description" content="Herbeleef de grote wedstrijden en trap op het ritme van de actie. Op je indoorfiets, met de wedstrijd in beeld dankzij Rouleur." />
+  <link rel="canonical" href="https://rouleur.club/nl/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="nl_BE" />
+  <meta property="og:site_name" content="Rouleur" />
+  <meta property="og:title" content="Rouleur — Indoorfietsen, wielerwedstrijden en GPX-routes" />
+  <meta property="og:description" content="Herbeleef de grote wedstrijden en trap op het ritme van de actie. Op je indoorfiets, met de wedstrijd in beeld dankzij Rouleur." />
+  <meta property="og:url" content="https://rouleur.club/nl/" />
+  <meta property="og:image" content="https://rouleur.club/assets/rouleur-logo.png" />
+  <meta property="og:image:width" content="1254" />
+  <meta property="og:image:height" content="1254" />
+  <meta property="og:image:alt" content="Rouleur — Ride like a legend, berg en fietser" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Rouleur — Indoorfietsen, wielerwedstrijden en GPX-routes" />
+  <meta name="twitter:description" content="Herbeleef de grote wedstrijden en trap op het ritme van de actie. Op je indoorfiets, met de wedstrijd in beeld dankzij Rouleur." />
+  <meta name="twitter:image" content="https://rouleur.club/assets/rouleur-logo.png" />
+  <meta name="twitter:image:alt" content="Rouleur — Ride like a legend, berg en fietser" />
+  <meta name="theme-color" content="#0a0a0a" />
+  <link rel="icon" type="image/png" href="/assets/favicon.png" />
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://rouleur.club/nl/#website",
+      "url": "https://rouleur.club/nl/",
+      "name": "Rouleur",
+      "inLanguage": "nl"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://rouleur.club/nl/#webpage",
+      "url": "https://rouleur.club/nl/",
+      "name": "Rouleur — Indoorfietsen, wielerwedstrijden en GPX-routes",
+      "description": "Herbeleef de grote wedstrijden en trap op het ritme van de actie. Op je indoorfiets, met de wedstrijd in beeld dankzij Rouleur.",
+      "inLanguage": "nl",
+      "isPartOf": {
+        "@id": "https://rouleur.club/nl/#website"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://rouleur.club/assets/rouleur-logo.png",
+        "width": 1254,
+        "height": 1254
+      }
+    }
+  ]
+}</script>
+  <style>
+    :root {
+      --ink: #0a0a0a;
+      --paper: #fafafa;
+      --muted: #5c5c5c;
+      --line: #e8e8e8;
+      --yellow: #edd206;
+      --pink: #ed167e;
+      --red: #ed262e;
+      --card: #ffffff;
+      --shadow: 0 18px 50px rgba(10, 10, 10, 0.08);
+      --radius: 22px;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      color: var(--ink);
+      background:
+        radial-gradient(1200px 500px at 85% -10%, rgba(245, 212, 0, 0.18), transparent 60%),
+        radial-gradient(900px 420px at -10% 20%, rgba(233, 30, 140, 0.12), transparent 55%),
+        var(--paper);
+      line-height: 1.55;
+    }
+
+    a { color: inherit; }
+    a:focus-visible { outline: 3px solid var(--pink); outline-offset: 4px; }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .btn { transition: none; } }
+
+    .wrap {
+      width: min(1080px, calc(100% - 2.5rem));
+      margin: 0 auto;
+    }
+
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 1.25rem 0 0.5rem;
+      gap: 1rem;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.85rem;
+      text-decoration: none;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+
+    .brand img {
+      width: 52px;
+      height: 52px;
+      object-fit: contain;
+    }
+
+    .brand span { font-size: 1.05rem; }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem 1.1rem;
+      font-size: 0.92rem;
+      font-weight: 500;
+      color: var(--muted);
+    }
+
+    nav a { text-decoration: none; }
+    nav a:hover { color: var(--ink); }
+
+    .hero {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 2.5rem;
+      align-items: center;
+      padding: 2.5rem 0 3.5rem;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.55rem;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--pink);
+      margin: 0 0 1rem;
+    }
+
+    .eyebrow::before,
+    .eyebrow::after {
+      content: "";
+      width: 18px;
+      height: 2px;
+      background: var(--pink);
+    }
+
+    h1 {
+      margin: 0 0 1rem;
+      font-size: clamp(2.4rem, 5vw, 4rem);
+      line-height: 1.05;
+      letter-spacing: -0.045em;
+    }
+
+    h1 em {
+      font-style: normal;
+      background: linear-gradient(90deg, var(--red), var(--yellow) 45%, var(--pink));
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .lede {
+      margin: 0 0 1.75rem;
+      font-size: 1.12rem;
+      color: var(--muted);
+      max-width: 36rem;
+    }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.45rem;
+      padding: 0.85rem 1.25rem;
+      border-radius: 999px;
+      text-decoration: none;
+      font-weight: 650;
+      font-size: 0.95rem;
+      border: 1px solid transparent;
+      transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.15s ease;
+    }
+
+    .btn:hover { transform: translateY(-1px); }
+
+    .btn-primary {
+      background: var(--ink);
+      color: white;
+      box-shadow: 0 10px 28px rgba(10, 10, 10, 0.18);
+    }
+
+    .btn-secondary {
+      background: white;
+      border-color: var(--line);
+    }
+
+    .hero-card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: calc(var(--radius) + 8px);
+      box-shadow: var(--shadow);
+      padding: 1.5rem;
+      text-align: center;
+    }
+
+    .hero-card img {
+      width: min(100%, 360px);
+      height: auto;
+      display: block;
+      margin: 0 auto 1rem;
+    }
+
+    .hero-card p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    section {
+      padding: 1rem 0 3.25rem;
+    }
+
+    .section-title {
+      margin: 0 0 0.5rem;
+      font-size: clamp(1.5rem, 3vw, 2rem);
+      letter-spacing: -0.03em;
+    }
+
+    .section-sub {
+      margin: 0 0 1.75rem;
+      color: var(--muted);
+      max-width: 40rem;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1rem;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 1.35rem 1.25rem;
+      box-shadow: 0 8px 24px rgba(10, 10, 10, 0.03);
+    }
+
+    .card h3 {
+      margin: 0 0 0.55rem;
+      font-size: 1.05rem;
+      letter-spacing: -0.02em;
+    }
+
+    .card p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .pill {
+      display: inline-block;
+      margin-bottom: 0.8rem;
+      padding: 0.25rem 0.65rem;
+      border-radius: 999px;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      background: rgba(245, 212, 0, 0.22);
+      color: #6b5a00;
+    }
+
+    .pill.pink { background: rgba(233, 30, 140, 0.12); color: #a01362; }
+    .pill.red { background: rgba(227, 28, 35, 0.12); color: #9d1218; }
+
+    .status {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 1rem;
+    }
+
+    .status-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      gap: 0.7rem;
+    }
+
+    .status-list li {
+      display: flex;
+      gap: 0.7rem;
+      align-items: flex-start;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 0.9rem 1rem;
+    }
+
+    .dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      margin-top: 0.45rem;
+      flex: 0 0 auto;
+      background: var(--pink);
+    }
+
+    .dot.ok { background: #1f9d55; }
+    .dot.next { background: var(--yellow); }
+
+    .status-list strong { display: block; font-size: 0.95rem; }
+    .status-list span { color: var(--muted); font-size: 0.9rem; }
+
+    .cta {
+      background: var(--ink);
+      color: white;
+      border-radius: calc(var(--radius) + 6px);
+      padding: 2rem 1.5rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1.25rem;
+      margin-bottom: 2rem;
+    }
+
+    .cta h2 {
+      margin: 0 0 0.35rem;
+      font-size: 1.55rem;
+      letter-spacing: -0.03em;
+    }
+
+    .cta p {
+      margin: 0;
+      color: rgba(255,255,255,0.72);
+      max-width: 36rem;
+    }
+
+    .cta .btn-primary {
+      background: var(--yellow);
+      color: var(--ink);
+      box-shadow: none;
+    }
+
+    #rouleur-demo { padding: 0; text-align: left; margin-top: 0; }
+    #rouleur-demo video, #rouleur-demo img { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: contain; border-radius: 12px; }
+    #rouleur-demo button { font: inherit; padding: .75rem; border: 1px solid var(--line); border-radius: 12px; background: var(--paper); color: var(--ink); cursor: pointer; }
+    #rouleur-demo .preview { width: 100%; }
+    #rouleur-demo button:focus-visible, #rouleur-demo summary:focus-visible { outline: 3px solid var(--pink); outline-offset: 4px; }
+    #rouleur-demo details { margin-top: 1rem; }
+    #rouleur-demo .credits { font-size: .8rem; margin-top: .75rem; }
+
+    footer {
+      border-top: 1px solid var(--line);
+      padding: 1.5rem 0 2.5rem;
+      color: var(--muted);
+      font-size: 0.88rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem 1.25rem;
+      justify-content: space-between;
+    }
+
+    footer a { color: var(--ink); font-weight: 600; text-decoration: none; }
+
+    @media (max-width: 860px) {
+      .hero, .grid, .status { grid-template-columns: 1fr; }
+      header { flex-wrap: wrap; }
+      nav { gap: .7rem; font-size: .85rem; }
+      .hero { padding-top: 1.5rem; }
+    }
+  </style>
+<link rel="alternate" hreflang="fr" href="https://rouleur.club/" />
+<link rel="alternate" hreflang="en" href="https://rouleur.club/en/" />
+<link rel="alternate" hreflang="nl" href="https://rouleur.club/nl/" />
+<link rel="alternate" hreflang="x-default" href="https://rouleur.club/" />
+<script src="/assets/language.js" defer></script>
+</head>
+<body>
+<nav class="language-picker" aria-label="Talen" style="display:flex;justify-content:flex-end;gap:16px;padding:12px 24px;font:inherit"><a data-language="fr" lang="fr" hreflang="fr" href="/">Français</a><a data-language="nl" lang="nl" hreflang="nl" href="/nl/" aria-current="page">Nederlands</a><a data-language="en" lang="en" hreflang="en" href="/en/">English</a></nav>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="/nl/">
+        <img src="/assets/rouleur-logo.png" width="1254" height="1254" alt="" />
+        <span>Rouleur</span>
+      </a>
+      <nav>
+        <a href="#vision">Visie</a>
+        <a href="#experiences">Ervaringen</a>
+        <a href="#demarrer">Aan de slag</a>
+        <a href="https://shop.rouleur.club/nl">Shop</a>
+        <a href="https://app.rouleur.club/?lang=nl" target="_blank" rel="noopener">App openen</a>
+      </nav>
+    </header>
+
+    <main>
+    <section class="hero">
+      <div>
+        <p class="eyebrow">Rouleur · Ride like a legend</p>
+        <h1>Herbeleef de grote wedstrijden, <em>en trap op het ritme van de actie.</em></h1>
+        <p class="lede">
+          Op je indoorfiets, met de wedstrijd in beeld. Herontdek de emotie van de grote wedstrijden en laat je meeslepen door de actie.
+        </p>
+        <div class="actions">
+          <a class="btn btn-primary" href="https://app.rouleur.club/?lang=nl" target="_blank" rel="noopener">App proberen</a>
+          <a class="btn btn-secondary" href="https://github.com/bevrard/legend" target="_blank" rel="noopener">Repository bekijken</a>
+        </div>
+      </div>
+      <aside class="hero-card">
+        <img src="/assets/rouleur-logo.png" width="1254" height="1254" alt="Rouleur — Ride like a legend, berg en fietser" />
+        <p>De grote wedstrijden. Aan jou om ze te beleven.</p>
+      </aside>
+    </section>
+
+    <section id="vision">
+      <h2 class="section-title">Passie voor fietsen als rode draad</h2>
+      <p class="section-sub">Kies een wedstrijd, stap op je fiets en geniet van de originele beelden en het commentaar. Laat de intensiteit van de wedstrijd je inspanning begeleiden.</p>
+      <div class="grid">
+        <article class="card"><span class="pill">Ontdekken</span><h3>Wedstrijden en renners</h3><p>Ontdek de edities in de catalogus, met video’s, winnaars en rennerfiches. Bewaar je favorieten en wedstrijden om later te bekijken.</p></article>
+        <article class="card"><span class="pill pink">Beleven</span><h3>Een verbonden fiets</h3><p>Verbind een compatibele Bluetooth-fiets of ontdek de demonstratie. De moeilijkheidsaansturing wordt expliciet ingeschakeld en hangt af van beschikbaar materiaal en inhoud.</p></article>
+        <article class="card"><span class="pill red">Verkennen</span><h3>Jouw route, jouw ontsnapping</h3><p>Importeer met Échappée een GPX en kies coaching of een arcadewedstrijd, binnen of buiten.</p></article>
+      </div>
+    </section>
+    <section id="presentation" aria-labelledby="presentation-title" hidden>
+      <h2 class="section-title" id="presentation-title">Rouleur in 15 seconden</h2>
+      <p class="section-sub">Ontdek de grote wedstrijden op je indoorfiets, in beeld.</p>
+      <div class="card">
+        <div id="rouleur-demo" aria-label="Rouleur-demonstratie"></div>
+      </div>
+    </section>
+    <section id="experiences">
+      <h2 class="section-title">Kies jouw manier van fietsen</h2>
+      <p class="section-sub">Een wedstrijd herbeleven, video’s na elkaar bekijken of je eigen ontsnapping.</p>
+      <div class="grid">
+        <article class="card"><span class="pill">Wedstrijden</span><h3>Herbeleef een grote wedstrijd</h3><p>Kies een editie en speel de video met het originele commentaar af. De duur is die van de beschikbare video.</p></article>
+        <article class="card"><span class="pill pink">Shuffle</span><h3>Fiets op het ritme van de beelden</h3><p>Speel video’s van grote wedstrijden na elkaar af met het originele commentaar. Ga naar de volgende of laat de wachtrij aan het einde van elke video doorgaan.</p></article>
+        <article class="card"><span class="pill red">Échappée</span><h3>Teken je rit uit</h3><p>Importeer je GPX en kies een coach om het tempo vast te houden of een arcadewedstrijd tegen twintig virtuele tegenstanders. Binnen of buiten.</p></article>
+      </div>
+    </section>
+    <section id="demarrer">
+      <h2 class="section-title">Voor je begint</h2>
+      <div class="status">
+        <ul class="status-list">
+          <li><span class="dot ok" aria-hidden="true"></span><div><strong>Ontdek de app als gast</strong><span>Met een account synchroniseer je je profiel, favorieten en persoonlijke bibliotheek.</span></div></li>
+          <li><span class="dot next" aria-hidden="true"></span><div><strong>Bereid je GPX voor Échappée voor</strong><span>Bestanden blijven in je lokale bibliotheek. Met een indoor-demonstratieroute ontdek je de modus ook zonder bestand. Bij herladen gaat de actieve sessie verloren.</span></div></li>
+          <li><span class="dot" aria-hidden="true"></span><div><strong>Houd buiten de pagina zichtbaar</strong><span>GPS-opvolging vereist een ontgrendelde telefoon; opvolging op de achtergrond is niet beschikbaar. Fietscompatibiliteit moet op het apparaat worden getest.</span></div></li>
+        </ul>
+        <aside class="card"><span class="pill">In ontwikkeling</span><h3>Een project dat blijft rollen</h3><p>De beschreven modi staan in de appcode. Beschikbaarheid hangt af van de inhoud en de uitgerolde versie. Échappée biedt coaching op maat van de sessie. Strava-integratie en trainingsprogramma’s over meerdere weken zijn nog toekomstplannen.</p></aside>
+      </div>
+    </section>
+    <section class="cta"><div><h2>Tijd om te fietsen.</h2><p>Een legendarische wedstrijd of je volgende ontsnapping: kies je vertrek.</p></div><a class="btn btn-primary" href="https://app.rouleur.club/?lang=nl" target="_blank" rel="noopener">Rouleur openen</a></section>
+    </main>
+    <footer>
+      <div>Rouleur · Ride like a legend</div>
+      <div>
+        <a href="/nl/confidentialite/">Privacy</a>
+        ·
+        <a href="/nl/suppression-des-donnees/">Gegevens verwijderen</a>
+        ·
+        <a href="https://github.com/bevrard/legend">GitHub</a>
+        ·
+        <a href="https://app.rouleur.club/?lang=nl">App</a>
+        ·
+        <a href="https://shop.rouleur.club/nl">Shop</a>
+      </div>
+    </footer>
+  </div>
+  <script type="module" src="/assets/demo/demo.js?v=captions-opt-in"></script>
+</body>
+</html>

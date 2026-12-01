@@ -82,7 +82,7 @@ assert page.meta['twitter:card'] == 'summary'
 for image in page.images:
     assert 'alt' in image
     assert int(image['width']) > 0 and int(image['height']) > 0
-    assert (ROOT / image['src']).is_file()
+    assert (ROOT / image['src'].lstrip('/')).is_file()
 assert set(page.anchors) <= page.ids, 'Ancre interne inexistante'
 schema = json.loads(page.schema)
 assert schema['@context'] == 'https://schema.org'
@@ -96,7 +96,7 @@ assert webpage['primaryImageOfPage']['url'] == page.meta['og:image']
 sitemap = ET.parse(ROOT / 'sitemap.xml')
 ns = {'s': 'http://www.sitemaps.org/schemas/sitemap/0.9'}
 legal_paths = ('confidentialite/', 'suppression-des-donnees/')
-assert [loc.text for loc in sitemap.findall('s:url/s:loc', ns)] == [canonical, *(canonical + path for path in legal_paths)]
+assert {loc.text for loc in sitemap.findall('s:url/s:loc', ns)} == {canonical + prefix + path for prefix in ('', 'en/', 'nl/') for path in ('', *legal_paths)}
 for path in legal_paths:
     legal = Page()
     legal_source = (ROOT / path / 'index.html').read_text()
@@ -113,7 +113,7 @@ for path in legal_paths:
     assert not any(value in (legal.meta.get('robots') or '').lower() for value in ('noindex', 'nofollow'))
     for img in legal.images:
         assert img.get('width') and img.get('height') and 'alt' in img
-        assert (ROOT / path / img['src']).resolve().is_file()
+        assert (ROOT / img['src'].lstrip('/')).resolve().is_file() if img['src'].startswith('/') else (ROOT / path / img['src']).resolve().is_file()
 
 robots = RobotFileParser()
 robots.parse((ROOT / 'robots.txt').read_text().splitlines())

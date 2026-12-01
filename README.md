@@ -176,3 +176,29 @@ la conformité de tous les parcours de l’application.
 Après fusion et déploiement GitHub Pages, vérifier les deux URLs publiques avant
 de les renseigner dans Meta. La vérification d’entreprise/identité Meta reste une
 opération séparée.
+
+## Internationalisation (#52)
+
+Les sources françaises éditables sont dans `locales/fr/` ; `locales/site.json`
+contient leurs traductions anglaises et néerlandaises. `python3 scripts/build-locales.py`
+reconstruit l’accueil et les deux pages légales à la racine (FR), sous `/en/` et
+sous `/nl/`, ainsi que le sitemap. Versionner les fichiers générés dans la même PR.
+La CI refuse un écart entre les sources et les pages générées.
+
+Le sélecteur de langue est disponible aussi sur mobile. Son choix reste sur cet
+appareil ; `?lang=fr|en|nl` permet une entrée explicite depuis l’app ou la boutique.
+Les pages contiennent leur langue HTML, leurs métadonnées et les liens `hreflang`.
+Les liens vers l’application transmettent `lang` ; le shop utilise `/en` et `/nl`,
+le français étant sa langue source. L’activation des langues Shopify reste une
+livraison distincte.
+
+La démonstration conserve son média et ses sous-titres français d’origine ; ses
+commandes sont traduites. Les textes légaux sont traduits depuis la source
+française, sans changement intentionnel des engagements. Les mentions techniques
+antérieures restent celles de la source ; une traduction ne les réaudite pas.
+
+Contrôles : `python3 scripts/check-seo.py`, `python3 scripts/check-locales.py`,
+`node --check assets/demo/demo.js`. La recette navigateur est partagée avec Legend :
+`I18N_SITE_ROOT=/chemin/echappee-site node tests/i18n/site-browser.mjs` depuis son
+checkout équipé de Playwright. Aucune publication GitHub Pages n’est déclenchée
+par cette recette locale.

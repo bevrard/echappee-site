@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://rouleur.club/</loc>
-  </url>
-  <url>
-    <loc>https://rouleur.club/confidentialite/</loc>
-  </url>
-  <url>
-    <loc>https://rouleur.club/suppression-des-donnees/</loc>
-  </url>
+  <url><loc>https://rouleur.club/</loc></url>
+  <url><loc>https://rouleur.club/en/</loc></url>
+  <url><loc>https://rouleur.club/nl/</loc></url>
+  <url><loc>https://rouleur.club/confidentialite/</loc></url>
+  <url><loc>https://rouleur.club/en/confidentialite/</loc></url>
+  <url><loc>https://rouleur.club/nl/confidentialite/</loc></url>
+  <url><loc>https://rouleur.club/suppression-des-donnees/</loc></url>
+  <url><loc>https://rouleur.club/en/suppression-des-donnees/</loc></url>
+  <url><loc>https://rouleur.club/nl/suppression-des-donnees/</loc></url>
 </urlset>
