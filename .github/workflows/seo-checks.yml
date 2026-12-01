@@ -3,6 +3,10 @@ on:
   pull_request:
     paths:
       - 'index.html'
+      - 'en/**'
+      - 'nl/**'
+      - 'locales/**'
+      - 'scripts/build-locales.py'
       - 'confidentialite/**'
       - 'suppression-des-donnees/**'
       - 'CNAME'
@@ -24,4 +28,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - run: python scripts/build-locales.py
+      - run: git diff --exit-code -- index.html confidentialite suppression-des-donnees en nl sitemap.xml
       - run: python scripts/check-seo.py
+      - run: python scripts/check-locales.py
