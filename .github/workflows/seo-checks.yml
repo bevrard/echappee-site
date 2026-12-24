@@ -9,6 +9,7 @@ on:
       - 'scripts/build-locales.py'
       - 'confidentialite/**'
       - 'suppression-des-donnees/**'
+      - 'support/**'
       - 'CNAME'
       - 'robots.txt'
       - 'sitemap.xml'
@@ -29,6 +30,6 @@ jobs:
         with:
           python-version: '3.12'
       - run: python scripts/build-locales.py
-      - run: git diff --exit-code -- index.html confidentialite suppression-des-donnees en nl sitemap.xml
+      - run: git diff --exit-code -- index.html confidentialite suppression-des-donnees support en nl sitemap.xml
       - run: python scripts/check-seo.py
       - run: python scripts/check-locales.py

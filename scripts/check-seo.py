@@ -95,9 +95,9 @@ assert webpage['description'] == page.meta['description']
 assert webpage['primaryImageOfPage']['url'] == page.meta['og:image']
 sitemap = ET.parse(ROOT / 'sitemap.xml')
 ns = {'s': 'http://www.sitemaps.org/schemas/sitemap/0.9'}
-legal_paths = ('confidentialite/', 'suppression-des-donnees/')
-assert {loc.text for loc in sitemap.findall('s:url/s:loc', ns)} == {canonical + prefix + path for prefix in ('', 'en/', 'nl/') for path in ('', *legal_paths)}
-for path in legal_paths:
+static_paths = ('confidentialite/', 'suppression-des-donnees/', 'support/')
+assert {loc.text for loc in sitemap.findall('s:url/s:loc', ns)} == {canonical + prefix + path for prefix in ('', 'en/', 'nl/') for path in ('', *static_paths)}
+for path in static_paths:
     legal = Page()
     legal_source = (ROOT / path / 'index.html').read_text()
     if '--allow-draft' not in sys.argv:
@@ -119,6 +119,6 @@ robots = RobotFileParser()
 robots.parse((ROOT / 'robots.txt').read_text().splitlines())
 assert robots.site_maps() == [canonical + 'sitemap.xml']
 for agent in ('Googlebot', 'Bingbot', '*'):
-    for path in ('', *legal_paths, 'assets/rouleur-logo.png', 'sitemap.xml'):
+    for path in ('', *static_paths, 'assets/rouleur-logo.png', 'sitemap.xml'):
         assert robots.can_fetch(agent, canonical + path), f'Exploration bloquée : {path}'
 print('SEO vérifié : métadonnées, URL canonique, partage, JSON-LD, sitemap et robots.txt.')
