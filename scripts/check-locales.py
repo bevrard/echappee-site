@@ -1,4 +1,4 @@
-"""Vérifie les neuf pages statiques et leurs liens locaux sans accès réseau."""
+"""Vérifie les pages statiques et leurs liens locaux sans accès réseau."""
 from pathlib import Path
 from html.parser import HTMLParser
 from urllib.parse import urlsplit
@@ -15,7 +15,7 @@ class Page(HTMLParser):
   for key in ['href','src','poster']:
    if a.get(key):self.links.append(a[key])
 for lang in ['fr','en','nl']:
- for path in ['index.html','confidentialite/index.html','suppression-des-donnees/index.html']:
+ for path in ['index.html','confidentialite/index.html','suppression-des-donnees/index.html','support/index.html']:
   file=ROOT/('' if lang=='fr' else lang)/path
   page=Page();page.feed(file.read_text())
   assert page.lang==lang,file
@@ -31,4 +31,4 @@ for lang in ['fr','en','nl']:
    if url.scheme or url.netloc or not url.path:continue
    local=(ROOT/url.path.lstrip('/')) if url.path.startswith('/') else file.parent/url.path
    assert local.is_file() or (local/'index.html').is_file(),(file,value)
-print('9 pages FR/EN/NL : langues, alternatives SEO et liens locaux vérifiés.')
+print('12 pages FR/EN/NL : langues, alternatives SEO et liens locaux vérifiés.')

@@ -718,5 +718,37 @@
   "politique de confidentialité": {
     "en": "privacy policy",
     "nl": "privacybeleid"
+  },
+  "Assistance Rouleur Club": {
+    "en": "Rouleur Club Support",
+    "nl": "Ondersteuning voor Rouleur Club"
+  },
+  "Obtenir de l’aide avec Rouleur Club, signaler un problème ou proposer une amélioration.": {
+    "en": "Get help with Rouleur Club, report a problem or suggest an improvement.",
+    "nl": "Krijg hulp bij Rouleur Club, meld een probleem of stel een verbetering voor."
+  },
+  "Contacter l’équipe": {
+    "en": "Contact the team",
+    "nl": "Contact opnemen"
+  },
+  "Pour toute question sur l’app, écrivez à l’adresse ci-dessous. Aucun compte Rouleur n’est nécessaire.": {
+    "en": "For questions about the app, email us at the address below. You can contact us without a Rouleur account.",
+    "nl": "Heb je een vraag over de app? Mail ons via het onderstaande adres. Je hebt geen Rouleur-account nodig."
+  },
+  "Si vous signalez un problème, indiquez le modèle de votre iPhone, la version d’iOS, la version de Rouleur Club et ce que vous faisiez au moment du problème. Ne communiquez jamais votre mot de passe ni vos codes de connexion.": {
+    "en": "When reporting a problem, include your iPhone model, iOS version, Rouleur Club version and what you were doing when it happened. Keep your password and sign-in codes private.",
+    "nl": "Vermeld bij een probleem je iPhone-model, de versie van iOS, de versie van Rouleur Club en wat je deed toen het probleem optrad. Deel je wachtwoord of inlogcodes nooit."
+  },
+  "Depuis l’application": {
+    "en": "In the app",
+    "nl": "In de app"
+  },
+  "Si vous êtes connecté, ouvrez Mon profil, puis Aide et feedback pour envoyer et suivre votre demande.": {
+    "en": "If you are signed in, open your profile and go to Help and feedback to send and track your request.",
+    "nl": "Ben je aangemeld? Ga naar je profiel en open Hulp en feedback om je vraag te versturen en op te volgen."
+  },
+  "Assistance": {
+    "en": "Support",
+    "nl": "Ondersteuning"
   }
 }

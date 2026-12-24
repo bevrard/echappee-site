@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Construit les pages EN/NL statiques depuis les trois pages françaises canoniques."""
+"""Construit les pages EN/NL statiques depuis les pages françaises canoniques."""
 from html.parser import HTMLParser
 from html import escape, unescape
 from urllib.parse import urljoin, urlsplit, urlunsplit, parse_qsl, urlencode
@@ -8,7 +8,7 @@ import json, re
 
 ROOT=Path(__file__).resolve().parents[1]
 CATALOG=json.loads((ROOT/'locales/site.json').read_text())
-PAGES=['index.html','confidentialite/index.html','suppression-des-donnees/index.html']
+PAGES=['index.html','confidentialite/index.html','suppression-des-donnees/index.html','support/index.html']
 LANGUAGES=['fr','en','nl']
 def route(page,lang):
  return ('/' if lang=='fr' else '/'+lang+'/')+('' if page=='index.html' else page.removesuffix('index.html'))
@@ -26,7 +26,7 @@ def link(value,page,lang):
  if parts.netloc and parts.netloc!='rouleur.club':return value
  absolute=urljoin('/'+page.removesuffix('index.html'),parts.path or '/')
  if absolute.startswith('/assets/'):return ('https://rouleur.club' if parts.netloc else '')+absolute+('?' + parts.query if parts.query else '')
- if absolute in ['/','/confidentialite/','/suppression-des-donnees/']:
+ if absolute in ['/','/confidentialite/','/suppression-des-donnees/','/support/']:
   local=('/' if lang=='fr' else '/'+lang+'/')+absolute.lstrip('/')
   return ('https://rouleur.club' if parts.netloc else '')+local+('#'+parts.fragment if parts.fragment else '')
  return value

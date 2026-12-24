@@ -98,7 +98,7 @@ par [CNAME](CNAME).
 - Le H1 décrit les courses cyclistes sur vélo indoor et appartient au contenu
   principal. Les dimensions intrinsèques des images réservent leur espace.
 - [robots.txt](robots.txt) autorise l’exploration et déclare le
-  [sitemap](sitemap.xml), qui contient la page d’accueil et les deux pages relatives aux données personnelles. Les ancres
+  [sitemap](sitemap.xml), qui contient la page d’accueil, les pages relatives aux données personnelles et l’assistance. Les ancres
   internes ne sont pas des pages distinctes ; aucune date de modification
   artificielle n’est publiée.
 - Le workflow [SEO checks](.github/workflows/seo-checks.yml) contrôle la cohérence
@@ -177,11 +177,18 @@ Après fusion et déploiement GitHub Pages, vérifier les deux URLs publiques av
 de les renseigner dans Meta. La vérification d’entreprise/identité Meta reste une
 opération séparée.
 
+## Assistance Rouleur Club
+
+Les pages publiques [/support/](support/index.html), [/nl/support/](nl/support/index.html)
+et [/en/support/](en/support/index.html) indiquent le contact de Rouleur et le
+parcours de feedback dans l’app. Elles servent d’URL d’assistance dans App Store
+Connect et restent accessibles sans compte.
+
 ## Internationalisation (#52)
 
 Les sources françaises éditables sont dans `locales/fr/` ; `locales/site.json`
 contient leurs traductions anglaises et néerlandaises. `python3 scripts/build-locales.py`
-reconstruit l’accueil et les deux pages légales à la racine (FR), sous `/en/` et
+reconstruit l’accueil, les pages légales et l’assistance à la racine (FR), sous `/en/` et
 sous `/nl/`, ainsi que le sitemap. Versionner les fichiers générés dans la même PR.
 La CI refuse un écart entre les sources et les pages générées.
 
