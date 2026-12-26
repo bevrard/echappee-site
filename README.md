@@ -13,6 +13,17 @@ Rouleur au commit `45ccc65`. Les limites outdoor, matérielles et de persistance
 restent explicites. Le coaching de séance appartient à Échappée ; les programmes
 sur plusieurs semaines et Strava restent des intentions.
 
+## Téléchargements Mac et Windows (#378)
+
+Les boutons de la page d’accueil pointent vers les fichiers
+`rouleur-macos.dmg` et `rouleur-windows-x64.exe` de la dernière
+[release stable publiée](https://github.com/bevrard/echappee-site/releases/latest).
+Le [workflow desktop de Legend](https://github.com/bevrard/legend/actions/workflows/desktop-release.yml)
+prépare les fichiers signés dans une release en brouillon sur ce dépôt.
+Vérifier la première release publique avant de mettre les boutons en ligne.
+Pour chaque nouvelle version, conserver les noms des fichiers et marquer la
+release desktop comme dernière release lors de sa publication.
+
 ## Démonstration courte (#310)
 
 La promesse est « Revivez les grandes courses, en pédalant au rythme de l’action. »
