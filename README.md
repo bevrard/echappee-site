@@ -13,14 +13,16 @@ Rouleur au commit `45ccc65`. Les limites outdoor, matérielles et de persistance
 restent explicites. Le coaching de séance appartient à Échappée ; les programmes
 sur plusieurs semaines et Strava restent des intentions.
 
-## Téléchargement Windows portable (#378)
+## Téléchargements Mac et Windows (#378)
 
-Le bouton de la page d’accueil pointe vers `rouleur-windows-x64.zip` dans la
+Les boutons de la page d’accueil pointent vers `rouleur-macos.dmg` et
+`rouleur-windows-x64.zip` dans la
 [dernière release stable publiée](https://github.com/bevrard/echappee-site/releases/latest).
 Le [workflow desktop de Legend](https://github.com/bevrard/legend/actions/workflows/desktop-release.yml)
-produit l’archive. Extraire tous les fichiers du ZIP puis lancer `Rouleur.exe`.
-Lors d’une nouvelle publication, conserver le nom du fichier et vérifier le
-téléchargement sans session GitHub.
+produit les deux packages. Sur Mac, ouvrir le DMG puis déplacer Rouleur dans
+Applications. Sur Windows, extraire tous les fichiers du ZIP puis lancer `Rouleur.exe`.
+Lors d’une nouvelle publication, conserver les noms et vérifier les deux
+téléchargements sans session GitHub.
 
 ## Démonstration courte (#310)
 
