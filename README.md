@@ -16,10 +16,11 @@ sur plusieurs semaines et Strava restent des intentions.
 ## Téléchargements Mac et Windows (#378)
 
 Les boutons de la page d’accueil pointent vers les fichiers
-`rouleur-macos.dmg` et `rouleur-windows-x64.exe` de la dernière
+`rouleur-macos.dmg` et `rouleur-windows-x64.zip` de la dernière
 [release stable publiée](https://github.com/bevrard/echappee-site/releases/latest).
 Le [workflow desktop de Legend](https://github.com/bevrard/legend/actions/workflows/desktop-release.yml)
-prépare les fichiers signés dans une release en brouillon sur ce dépôt.
+prépare le DMG Mac signé et le ZIP portable Windows dans une release en
+brouillon sur ce dépôt. Sur Windows, extraire le ZIP puis lancer `Rouleur.exe`.
 Vérifier la première release publique avant de mettre les boutons en ligne.
 Pour chaque nouvelle version, conserver les noms des fichiers et marquer la
 release desktop comme dernière release lors de sa publication.
